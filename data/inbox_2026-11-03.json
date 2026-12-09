@@ -1,0 +1,166 @@
+{
+  "source": "Salty Pawz case, Evidence B: Wanda's inbox, Tuesday November 3, 2026",
+  "date": "2026-11-03",
+  "messages": [
+    {
+      "id": 1,
+      "sender": "Karen M., Raleigh",
+      "via": "Etsy",
+      "time": "05:52",
+      "text": "My lab is allergic to chicken. Is the Party Pooch okay for him?",
+      "customer_facing": true
+    },
+    {
+      "id": 2,
+      "sender": "Derek P., Norfolk",
+      "via": "Etsy",
+      "time": "06:10",
+      "text": "Are your treats grain-free?",
+      "customer_facing": true
+    },
+    {
+      "id": 3,
+      "sender": "Priya S., Boston",
+      "via": "Email",
+      "time": "06:14",
+      "text": "How long does shipping take to Massachusetts? It's a birthday gift for the 10th.",
+      "customer_facing": true
+    },
+    {
+      "id": 4,
+      "sender": "Tom H., Charlotte",
+      "via": "Etsy",
+      "time": "06:31",
+      "text": "I forgot to add a gift note. Can you write \"Happy 5th birthday, Rufus\"?",
+      "customer_facing": true
+    },
+    {
+      "id": 5,
+      "sender": "Linda G., Atlanta",
+      "via": "Etsy",
+      "time": "07:02",
+      "text": "I ordered on October 26 and still have nothing. Tracking hasn't moved in four days. Not happy.",
+      "customer_facing": true
+    },
+    {
+      "id": 6,
+      "sender": "Marcus B., Durham",
+      "via": "Etsy",
+      "time": "07:20",
+      "text": "My dog has a beef allergy. Which treats are safe?",
+      "customer_facing": true
+    },
+    {
+      "id": 7,
+      "sender": "Ellen R., Richmond",
+      "via": "Email",
+      "time": "08:05",
+      "text": "Can I set up Lamb Lovies to arrive every month automatically? My dog won't eat anything else.",
+      "customer_facing": true
+    },
+    {
+      "id": 8,
+      "sender": "Sam K., Wilmington",
+      "via": "Etsy",
+      "time": "09:15",
+      "text": "Is it okay to give these to a 10-week-old puppy?",
+      "customer_facing": true
+    },
+    {
+      "id": 9,
+      "sender": "Dune Dog Boutique, Duck, NC",
+      "via": "Email",
+      "time": "10:48",
+      "text": "We run a pet boutique on the Outer Banks. Our customers keep asking for your treats. Could we buy 40 pouches a month at a wholesale price?",
+      "customer_facing": true
+    },
+    {
+      "id": 10,
+      "sender": "Joy T., Arlington",
+      "via": "Email",
+      "time": "11:30",
+      "text": "I'd rather pay you directly than through Etsy. Is that possible?",
+      "customer_facing": true
+    },
+    {
+      "id": 11,
+      "sender": "Ana V., Columbia",
+      "via": "Etsy",
+      "time": "12:10",
+      "text": "How long do the treats stay fresh once opened?",
+      "customer_facing": true
+    },
+    {
+      "id": 12,
+      "sender": "Ridge Realty, Kill Devil Hills",
+      "via": "Email",
+      "time": "13:05",
+      "text": "We'd like 60 Party Pooch pouches as client gifts, delivered by December 12. Can you do that, and is there a discount?",
+      "customer_facing": true
+    },
+    {
+      "id": 13,
+      "sender": "Hannah L., Pittsburgh",
+      "via": "Etsy",
+      "time": "13:40",
+      "text": "Please change my shipping address to 412 Forbes Ave. Order SP-40325.",
+      "customer_facing": true
+    },
+    {
+      "id": 14,
+      "sender": "Seaside Animal Clinic, Nags Head",
+      "via": "Email",
+      "time": "14:20",
+      "text": "Your business cards ran out weeks ago and clients keep asking. Would you like to put a small display of treats at our front desk?",
+      "customer_facing": true
+    },
+    {
+      "id": 15,
+      "sender": "Carlos D., Toronto",
+      "via": "Etsy",
+      "time": "15:05",
+      "text": "Do you ship to Canada?",
+      "customer_facing": true
+    },
+    {
+      "id": 16,
+      "sender": "Ray, bison rancher",
+      "via": "Email",
+      "time": "16:00",
+      "text": "Following up on our call: bison goes up 15% in January, and my minimum order is now 50 lb.",
+      "customer_facing": false
+    },
+    {
+      "id": 17,
+      "sender": "Bev W., Nashville",
+      "via": "Etsy",
+      "time": "17:30",
+      "text": "My dog is allergic to chicken. Do you have anything without it?",
+      "customer_facing": true
+    },
+    {
+      "id": 18,
+      "sender": "Mia F., Savannah",
+      "via": "Etsy",
+      "time": "18:45",
+      "text": "Just wanted to say Biscuit goes crazy for the Lamb Lovies. Thank you! Give Cosmo a pat from us.",
+      "customer_facing": true
+    },
+    {
+      "id": 19,
+      "sender": "Jim",
+      "via": "Text",
+      "time": "19:30",
+      "text": "Weebly has a built-in store. Want me to turn it on, so people can pay on our site instead of Etsy?",
+      "customer_facing": false
+    },
+    {
+      "id": 20,
+      "sender": "Jamie",
+      "via": "Text",
+      "time": "20:40",
+      "text": "Can we talk about January? Work is changing my schedule and I might not be able to do weeknights anymore.",
+      "customer_facing": false
+    }
+  ]
+}

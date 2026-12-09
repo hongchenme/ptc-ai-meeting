@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Salty Pawz bot: Wanda's escalation queue is runtime data
+data/wanda_queue*.jsonl
