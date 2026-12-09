@@ -17,7 +17,7 @@ from google.adk.runners import InMemoryRunner
 from google.genai import types
 
 from salty_pawz_agent.agent import build_instruction, root_agent
-from salty_pawz_agent.tools.orders import SAMPLE_CSV
+from salty_pawz_agent.tools.orders import SYNTHETIC_CSV
 
 
 class ScriptedLlm(BaseLlm):
@@ -47,9 +47,9 @@ class ScriptedLlm(BaseLlm):
 
 
 def test_runner_calls_real_tool(monkeypatch, tmp_path):
-    monkeypatch.setenv("SALTY_PAWZ_ORDERS_CSV", str(SAMPLE_CSV))
+    monkeypatch.setenv("SALTY_PAWZ_ORDERS_CSV", str(SYNTHETIC_CSV))
     monkeypatch.setenv("SALTY_PAWZ_QUEUE", str(tmp_path / "q.jsonl"))
-    monkeypatch.setenv("SALTY_PAWZ_TODAY", "2026-11-03")
+    monkeypatch.setenv("SALTY_PAWZ_NOW", "2026-11-03T14:00")
 
     llm = ScriptedLlm()
     agent = Agent(name="test_agent", model=llm,

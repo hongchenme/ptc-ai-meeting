@@ -78,25 +78,57 @@ python scripts/run_inbox_demo.py          # every customer message
 python scripts/run_inbox_demo.py 1 3 13   # chosen messages
 ```
 
-Try asking it:
-- "Where's my order SP-40312? Last name Harris."
+Try asking it (the bot's clock is Tuesday Nov 3, 2026, 2pm):
+- "Where's my order SP-40312? Last name Harris." (paid, baked tonight, ships Wednesday)
 - "My dog is allergic to chicken, what can he have?"
 - "Will it get to Boston by November 10 if I order today?"
 - "Please change the address on SP-40325 to 412 Forbes Ave, last name Lee."
 
+Move the clock to see orders baking, packed and shipped:
+
+```bash
+SALTY_PAWZ_NOW=2026-11-06T12:00 adk web
+```
+
 Tests (no API key needed): `pytest -q`
 
-## Data
+## Data: synthetic for this prototype
+
+All order data is **synthetic**. Nothing in `data/` is a real customer.
 
 | File | What it is |
 |---|---|
-| `data/orders_sample.csv` | **Sample orders.** The first 5 rows are the real rows printed in the case. The rest (SP-40317 onward) are **made up for the demo**, to show different statuses. |
-| `data/salty_pawz_orders_week_of_2026-11-02.csv` | **Put the real 151-order export here.** The bot uses it automatically when it's there. |
-| `data/inbox_2026-11-03.json` | Evidence B, the 20 messages, as given in the case |
+| `data/orders_synthetic_week_of_2026-11-02.csv` | A made-up week of 151 orders (SP-40312 to SP-40462, Mon Nov 2 to Sun Nov 8, 2026) in the Evidence C columns. Made by `scripts/generate_synthetic_orders.py` (fixed seed, so it's the same every run). |
+| `data/inbox_2026-11-03.json` | The 20 inbox messages from Evidence B in the case |
 | `data/wanda_queue.jsonl` | Wanda's queue, written while the bot runs (not committed) |
 
-Set `SALTY_PAWZ_TODAY=2026-11-03` to make dates and late-order checks
-behave as they would on the case's Tuesday.
+The synthetic week is shaped to match the case:
+
+| Case says | Synthetic week |
+|---|---|
+| Sales mix 45% Party Pooch, 32% Lamb, 18% Chicken, 5% Bison | 42%, 36%, 18%, 4% |
+| Nearly half ship to North Carolina | 50% |
+| About half are repeat customers | 50% |
+| About 1 in 7 orders has a gift note | 12% |
+| 19 new orders overnight before Tuesday | 19 |
+| The first 5 rows printed in the case | The same 5 rows |
+
+Some inbox senders have orders, so the demo can look them up: Hannah L.
+(SP-40325, Pittsburgh), Tom H. (SP-40327, Charlotte), Karen M. (SP-40329),
+Ellen R. (SP-40335) and Mia F. (SP-40360). Linda G.'s order from October 26
+is deliberately not in the week, so the bot escalates it.
+
+**Order status follows the kitchen schedule** (`salty_pawz_agent/schedule.py`):
+Jamie bakes Tue to Thu 6 to 10pm, Rosa bakes Sat and Sun 9am to 3pm; treats
+cool overnight, then are packed at 7:45am and shipped on the 11:45am trip,
+Monday to Saturday. So status moves
+`paid -> baking -> baked -> packed -> shipped` as the clock moves. Orders
+placed after the clock time don't exist yet. Address and gift-note changes
+are accepted until the box is packed.
+
+To use real data later, put the Etsy export at
+`data/salty_pawz_orders_week_of_2026-11-02.csv` (the bot uses it
+automatically), and set `SALTY_PAWZ_NOW=live`.
 
 ## What changes for Wanda
 

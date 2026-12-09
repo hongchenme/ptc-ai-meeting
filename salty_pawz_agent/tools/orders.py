@@ -7,24 +7,29 @@ from __future__ import annotations
 
 import csv
 import os
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from functools import lru_cache
 from pathlib import Path
 
 from ..knowledge import DISPATCH_BUSINESS_DAYS, SHIPPING_TRANSIT_DAYS
+from ..schedule import status_at, timeline
 from .escalation import escalate_to_wanda
 
 DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 REAL_CSV = DATA_DIR / "salty_pawz_orders_week_of_2026-11-02.csv"
-SAMPLE_CSV = DATA_DIR / "orders_sample.csv"
+SYNTHETIC_CSV = DATA_DIR / "orders_synthetic_week_of_2026-11-02.csv"
+
+# The prototype replays the case's week. By default the clock is Tuesday
+# Nov 3, 2026, 2pm: the day of Wanda's logged inbox (Evidence A and B).
+DEMO_NOW = datetime(2026, 11, 3, 14, 0)
 
 
 def orders_csv_path() -> Path:
-    """The real Etsy export if it is in data/, else the sample file."""
+    """The real Etsy export if it is in data/, else the synthetic week."""
     override = os.environ.get("SALTY_PAWZ_ORDERS_CSV")
     if override:
         return Path(override)
-    return REAL_CSV if REAL_CSV.exists() else SAMPLE_CSV
+    return REAL_CSV if REAL_CSV.exists() else SYNTHETIC_CSV
 
 
 @lru_cache(maxsize=4)
@@ -42,12 +47,40 @@ def load_orders() -> dict[str, list[dict]]:
     return _load(str(orders_csv_path()))
 
 
+def now() -> datetime:
+    """The bot's clock.
+
+    SALTY_PAWZ_NOW=2026-11-06T12:00 sets it; SALTY_PAWZ_NOW=live uses the
+    real time. Unset, it is DEMO_NOW.
+    """
+    value = os.environ.get("SALTY_PAWZ_NOW", "").strip()
+    if value.lower() == "live":
+        return datetime.now().replace(second=0, microsecond=0)
+    if value:
+        return datetime.fromisoformat(value)
+    return DEMO_NOW
+
+
 def today() -> date:
-    """Today's date, or SALTY_PAWZ_TODAY (YYYY-MM-DD) to replay a past week."""
-    override = os.environ.get("SALTY_PAWZ_TODAY")
-    if override:
-        return date.fromisoformat(override)
-    return date.today()
+    return now().date()
+
+
+def _ordered_at(row: dict) -> datetime:
+    return datetime.fromisoformat(
+        f"{row['order_date']}T{row.get('order_time') or '00:00'}")
+
+
+def _export_time(orders: dict[str, list[dict]]) -> datetime:
+    return max(_ordered_at(rows[0]) for rows in orders.values())
+
+
+def _status_now(row: dict, orders: dict[str, list[dict]]) -> str:
+    """The export's status, or, when the clock is set inside the export's
+    week, the status the kitchen schedule gives at that moment."""
+    clock = now()
+    if clock < _export_time(orders):
+        return status_at(_ordered_at(row), clock)
+    return row.get("status", "").lower()
 
 
 def _add_days(start: date, n: int, workdays: set[int]) -> date:
@@ -92,7 +125,8 @@ def _verified(rows: list[dict], verification: str) -> bool:
 STATUS_MEANING = {
     "shipped": "Baked, packed and handed to USPS.",
     "packed": "Baked and packed; it goes to the post office on the next trip.",
-    "baking": "In the oven or cooling; it will be packed next.",
+    "baking": "In the oven right now.",
+    "baked": "Baked and cooling overnight; it will be packed and shipped next.",
     "in production": "Being baked for the next shift.",
     "paid": "Received and paid; it will be baked in the next shift.",
     "open": "Received; it will be baked in the next shift.",
@@ -124,7 +158,10 @@ def get_order_status(order_id: str, verification: str) -> dict:
         oid = "SP-" + oid
     elif oid.startswith("SP") and not oid.startswith("SP-"):
         oid = "SP-" + oid[2:]
-    rows = load_orders().get(oid)
+    orders = load_orders()
+    rows = orders.get(oid)
+    if rows and _ordered_at(rows[0]) > now():
+        rows = None  # not placed yet at the bot's clock time
     if not rows:
         return {
             "status": "not_found",
@@ -145,9 +182,9 @@ def get_order_status(order_id: str, verification: str) -> dict:
 
     row = rows[0]
     order_date = date.fromisoformat(row["order_date"])
-    status = row.get("status", "").lower()
+    status = _status_now(row, orders)
     w = _window(order_date, row.get("shipping", ""))
-    now = today()
+    current = today()
 
     result = {
         "status": "ok",
@@ -169,16 +206,22 @@ def get_order_status(order_id: str, verification: str) -> dict:
         "ships_by": w["ships_by"].isoformat(),
         "expected_delivery_window": (
             f"{w['earliest'].isoformat()} to {w['latest'].isoformat()}"),
+        # Address labels and gift notes are printed when the box is packed.
         "can_still_change": status not in {
-            "shipped", "delivered", "cancelled", "canceled", "refunded"},
+            "packed", "shipped", "delivered", "cancelled", "canceled",
+            "refunded"},
     }
-    if status != "delivered" and now > w["latest"]:
+    if status in {"paid", "baking", "baked"}:
+        plan = timeline(_ordered_at(row))
+        result["baking_shift"] = plan["baking"].strftime("%A %B %-d, %-I:%M %p")
+        result["planned_ship_date"] = plan["shipped"].date().isoformat()
+    if status != "delivered" and current > w["latest"]:
         result["looks_late"] = True
         result["advice"] = (
             "Past the latest expected delivery date. Apologise, and escalate "
             "to Wanda as a late order so she can check USPS tracking."
         )
-    elif status not in {"shipped", "delivered"} and now > w["ships_by"]:
+    elif status not in {"shipped", "delivered"} and current > w["ships_by"]:
         result["looks_late"] = True
         result["advice"] = "Past the ship-by date. Escalate to Wanda."
     return result

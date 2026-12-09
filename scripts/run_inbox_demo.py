@@ -20,8 +20,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-# Replay the case's Tuesday, so dates and "is it late?" make sense.
-os.environ.setdefault("SALTY_PAWZ_TODAY", "2026-11-03")
+# Replay the case's Tuesday (the bot's default clock is Tue Nov 3, 2pm).
+os.environ.setdefault("SALTY_PAWZ_NOW", "2026-11-03T14:00")
 os.environ.setdefault("SALTY_PAWZ_QUEUE", str(ROOT / "data" / "wanda_queue_demo.jsonl"))
 
 from dotenv import load_dotenv  # noqa: E402

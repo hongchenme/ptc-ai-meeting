@@ -1,0 +1,152 @@
+order_id,order_date,order_time,channel,customer,repeat_customer,product,quantity,unit_price_usd,order_total_usd,ship_city,ship_state,shipping,gift_note,status
+SP-40312,2026-11-02,06:11,Etsy,Q. Harris,yes,Party Pooch,1,20,20,Raleigh,NC,USPS Ground Advantage,,shipped
+SP-40313,2026-11-02,07:04,Website via Etsy,B. Nguyen,yes,Party Pooch,1,20,20,Brooklyn,NY,USPS Priority,Congrats on the new pup!,shipped
+SP-40314,2026-11-02,07:21,Etsy,I. Garcia,yes,Party Pooch,1,20,20,Wilmington,NC,USPS Ground Advantage,,shipped
+SP-40315,2026-11-02,07:57,Etsy,W. Hall,no,Lamb Lovies,1,24,24,Greensboro,NC,USPS Ground Advantage,Congrats on the new pup!,shipped
+SP-40316,2026-11-02,09:03,Etsy,K. Wilson,no,Party Pooch,2,20,40,Brooklyn,NY,USPS Ground Advantage,"Happy birthday, Biscuit!",shipped
+SP-40317,2026-11-02,09:43,Website via Etsy,G. Ward,no,Lamb Lovies,2,24,48,Charlotte,NC,USPS Ground Advantage,,shipped
+SP-40318,2026-11-02,10:27,Etsy,P. Richardson,yes,Party Pooch,2,20,40,Orlando,FL,USPS Priority,,shipped
+SP-40319,2026-11-02,11:32,Etsy,P. Cooper,yes,Party Pooch,1,20,20,Charleston,SC,USPS Priority,,shipped
+SP-40320,2026-11-02,11:54,Etsy,G. Phillips,yes,Lamb Lovies,1,24,24,Wilmington,NC,USPS Ground Advantage,,shipped
+SP-40321,2026-11-02,12:41,Etsy,S. Richardson,no,Lamb Lovies,2,24,48,Nashville,TN,USPS Ground Advantage,,shipped
+SP-40322,2026-11-02,13:25,Website via Etsy,P. Anderson,yes,Party Pooch,1,20,20,Savannah,GA,USPS Ground Advantage,,shipped
+SP-40323,2026-11-02,13:54,Etsy,F. Nelson,yes,Lamb Lovies,1,24,24,Charlotte,NC,USPS Priority,,shipped
+SP-40324,2026-11-02,14:45,Etsy,R. Brown,no,Chicken Cuties,2,15,30,Asheville,NC,USPS Ground Advantage,,shipped
+SP-40325,2026-11-02,15:13,Etsy,H. Lee,no,Party Pooch,1,20,20,Pittsburgh,PA,USPS Ground Advantage,,shipped
+SP-40326,2026-11-02,15:19,Website via Etsy,F. Garcia,no,Bison Bites,1,21,21,Pittsburgh,PA,USPS Ground Advantage,,shipped
+SP-40327,2026-11-02,16:29,Etsy,T. Holt,no,Lamb Lovies,1,24,24,Charlotte,NC,USPS Priority,,shipped
+SP-40328,2026-11-02,17:31,Etsy,L. Rivera,yes,Party Pooch,2,20,40,Baltimore,MD,USPS Priority,,shipped
+SP-40329,2026-11-02,17:33,Website via Etsy,K. Moore,yes,Lamb Lovies,1,24,24,Raleigh,NC,USPS Ground Advantage,,shipped
+SP-40330,2026-11-02,18:40,Etsy,M. Young,yes,Party Pooch,1,20,20,Raleigh,NC,USPS Ground Advantage,,shipped
+SP-40331,2026-11-02,19:33,Website via Etsy,R. Stewart,no,Chicken Cuties,1,15,15,Arlington,VA,USPS Ground Advantage,,shipped
+SP-40332,2026-11-02,19:38,Etsy,D. Bailey,no,Party Pooch,1,20,20,Norfolk,VA,USPS Ground Advantage,,shipped
+SP-40333,2026-11-02,20:59,Etsy,D. Murphy,no,Lamb Lovies,1,24,24,Jacksonville,FL,USPS Priority,,shipped
+SP-40334,2026-11-02,21:25,Etsy,H. Harris,no,Party Pooch,1,20,20,Hoboken,NJ,USPS Priority,,shipped
+SP-40335,2026-11-02,23:04,Website via Etsy,E. Russo,yes,Lamb Lovies,2,24,48,Richmond,VA,USPS Ground Advantage,,shipped
+SP-40336,2026-11-03,01:08,Website via Etsy,M. Collins,no,Party Pooch,1,20,20,Arlington,VA,USPS Ground Advantage,,shipped
+SP-40337,2026-11-03,01:29,Website via Etsy,W. Howard,no,Party Pooch,1,20,20,Brooklyn,NY,USPS Ground Advantage,,shipped
+SP-40338,2026-11-03,02:14,Website via Etsy,N. Anderson,yes,Chicken Cuties,1,15,15,Chapel Hill,NC,USPS Priority,,shipped
+SP-40339,2026-11-03,02:25,Etsy,R. Wood,no,Party Pooch,1,20,20,Raleigh,NC,USPS Ground Advantage,,shipped
+SP-40340,2026-11-03,02:35,Website via Etsy,J. Allen,no,Party Pooch,1,20,20,Raleigh,NC,USPS Priority,,shipped
+SP-40341,2026-11-03,03:05,Etsy,L. Smith,no,Party Pooch,1,20,20,Jacksonville,FL,USPS Ground Advantage,,shipped
+SP-40342,2026-11-03,03:15,Etsy,W. Johnson,yes,Chicken Cuties,1,15,15,Wilmington,NC,USPS Ground Advantage,,shipped
+SP-40343,2026-11-03,03:35,Etsy,S. Parker,yes,Party Pooch,1,20,20,Cary,NC,USPS Ground Advantage,,shipped
+SP-40344,2026-11-03,03:53,Etsy,F. Morris,yes,Party Pooch,1,20,20,Hoboken,NJ,USPS Priority,,shipped
+SP-40345,2026-11-03,03:53,Etsy,T. Cook,yes,Chicken Cuties,2,15,30,Nashville,TN,USPS Ground Advantage,,shipped
+SP-40346,2026-11-03,05:38,Etsy,L. Martinez,no,Lamb Lovies,1,24,24,Raleigh,NC,USPS Ground Advantage,,shipped
+SP-40347,2026-11-03,05:45,Etsy,B. Martinez,no,Chicken Cuties,2,15,30,Raleigh,NC,USPS Ground Advantage,,shipped
+SP-40348,2026-11-03,05:51,Etsy,C. Martin,yes,Chicken Cuties,1,15,15,Asheville,NC,USPS Ground Advantage,,shipped
+SP-40349,2026-11-03,07:00,Etsy,W. King,yes,Chicken Cuties,1,15,15,Columbia,SC,USPS Ground Advantage,,shipped
+SP-40350,2026-11-03,09:20,Website via Etsy,N. King,no,Chicken Cuties,1,15,15,Orlando,FL,USPS Priority,,shipped
+SP-40351,2026-11-03,11:48,Website via Etsy,C. Scott,yes,Party Pooch,1,20,20,Boston,MA,USPS Ground Advantage,,shipped
+SP-40352,2026-11-03,14:43,Website via Etsy,E. Taylor,yes,Party Pooch,2,20,40,Pittsburgh,PA,USPS Ground Advantage,,shipped
+SP-40353,2026-11-03,15:36,Etsy,P. Phillips,no,Chicken Cuties,1,15,15,Charlotte,NC,USPS Priority,,shipped
+SP-40354,2026-11-03,18:25,Etsy,N. Kim,yes,Lamb Lovies,1,24,24,Raleigh,NC,USPS Ground Advantage,,shipped
+SP-40355,2026-11-03,19:54,Website via Etsy,D. Kelly,no,Party Pooch,1,20,20,Columbia,SC,USPS Ground Advantage,,shipped
+SP-40356,2026-11-03,21:55,Etsy,K. Rivera,no,Party Pooch,1,20,20,Boston,MA,USPS Ground Advantage,,shipped
+SP-40357,2026-11-03,22:30,Website via Etsy,T. Chen,yes,Chicken Cuties,1,15,15,Greenville,NC,USPS Priority,,shipped
+SP-40358,2026-11-03,22:51,Etsy,A. Chen,no,Party Pooch,1,20,20,New York,NY,USPS Priority,,shipped
+SP-40359,2026-11-04,09:02,Etsy,L. Wilson,yes,Party Pooch,1,20,20,New York,NY,USPS Ground Advantage,,shipped
+SP-40360,2026-11-04,10:02,Etsy,M. Flores,yes,Lamb Lovies,1,24,24,Savannah,GA,USPS Ground Advantage,,shipped
+SP-40361,2026-11-04,11:19,Etsy,K. Murphy,no,Chicken Cuties,1,15,15,Chapel Hill,NC,USPS Priority,,shipped
+SP-40362,2026-11-04,12:08,Website via Etsy,M. Gray,yes,Party Pooch,1,20,20,Hoboken,NJ,USPS Priority,"Good boy, Murphy!",shipped
+SP-40363,2026-11-04,12:16,Etsy,P. Wilson,yes,Party Pooch,1,20,20,Arlington,VA,USPS Ground Advantage,,shipped
+SP-40364,2026-11-04,13:30,Etsy,C. Gray,yes,Lamb Lovies,3,24,72,New York,NY,USPS Ground Advantage,,shipped
+SP-40365,2026-11-04,14:53,Etsy,C. Carter,no,Party Pooch,1,20,20,Arlington,VA,USPS Ground Advantage,,shipped
+SP-40366,2026-11-04,15:42,Etsy,P. King,no,Chicken Cuties,1,15,15,Greenville,NC,USPS Ground Advantage,,shipped
+SP-40367,2026-11-04,16:11,Etsy,B. Patel,no,Party Pooch,1,20,20,Arlington,VA,USPS Ground Advantage,,shipped
+SP-40368,2026-11-04,16:28,Etsy,L. Edwards,no,Chicken Cuties,1,15,15,Nashville,TN,USPS Ground Advantage,,shipped
+SP-40369,2026-11-04,17:10,Website via Etsy,D. Howard,yes,Party Pooch,1,20,20,Richmond,VA,USPS Ground Advantage,,shipped
+SP-40370,2026-11-04,17:35,Etsy,K. Kim,no,Party Pooch,2,20,40,Durham,NC,USPS Ground Advantage,,shipped
+SP-40371,2026-11-04,17:45,Etsy,A. Richardson,yes,Bison Bites,1,21,21,Baltimore,MD,USPS Priority,,shipped
+SP-40372,2026-11-04,17:57,Website via Etsy,F. Jackson,no,Party Pooch,1,20,20,Winston-Salem,NC,USPS Ground Advantage,,shipped
+SP-40373,2026-11-04,18:07,Etsy,B. Moore,no,Party Pooch,1,20,20,Nags Head,NC,USPS Ground Advantage,,shipped
+SP-40374,2026-11-04,18:18,Etsy,M. Anderson,no,Lamb Lovies,2,24,48,Savannah,GA,USPS Ground Advantage,,shipped
+SP-40375,2026-11-04,18:52,Etsy,P. Bell,yes,Party Pooch,1,20,20,Charlotte,NC,USPS Ground Advantage,,shipped
+SP-40376,2026-11-04,20:22,Website via Etsy,M. Cox,no,Party Pooch,1,20,20,Arlington,VA,USPS Priority,,shipped
+SP-40377,2026-11-04,20:38,Etsy,W. Lopez,no,Party Pooch,1,20,20,Kill Devil Hills,NC,USPS Ground Advantage,"Happy birthday, Bella!",shipped
+SP-40378,2026-11-04,20:45,Etsy,C. Thomas,yes,Party Pooch,1,20,20,Columbia,SC,USPS Ground Advantage,,shipped
+SP-40379,2026-11-04,21:16,Etsy,T. Cox,yes,Lamb Lovies,1,24,24,Philadelphia,PA,USPS Priority,,shipped
+SP-40380,2026-11-05,07:07,Etsy,S. Smith,yes,Lamb Lovies,2,24,48,Kill Devil Hills,NC,USPS Ground Advantage,,shipped
+SP-40381,2026-11-05,10:55,Etsy,L. Turner,yes,Party Pooch,1,20,20,Charlotte,NC,USPS Ground Advantage,,shipped
+SP-40382,2026-11-05,11:29,Website via Etsy,A. Price,no,Party Pooch,1,20,20,Arlington,VA,USPS Ground Advantage,,shipped
+SP-40383,2026-11-05,12:26,Etsy,A. Morris,yes,Party Pooch,1,20,20,Charleston,SC,USPS Ground Advantage,,shipped
+SP-40384,2026-11-05,12:28,Etsy,F. Patel,no,Lamb Lovies,3,24,72,Virginia Beach,VA,USPS Ground Advantage,,shipped
+SP-40385,2026-11-05,12:42,Website via Etsy,N. Hall,yes,Lamb Lovies,2,24,48,Winston-Salem,NC,USPS Ground Advantage,,shipped
+SP-40386,2026-11-05,13:51,Etsy,A. Davis,yes,Party Pooch,1,20,20,Nashville,TN,USPS Ground Advantage,,shipped
+SP-40387,2026-11-05,14:18,Etsy,N. Nelson,yes,Party Pooch,1,20,20,Greensboro,NC,USPS Ground Advantage,,shipped
+SP-40388,2026-11-05,15:21,Etsy,A. Martinez,no,Chicken Cuties,2,15,30,Greensboro,NC,USPS Ground Advantage,"Happy Gotcha Day, Luna!",shipped
+SP-40389,2026-11-05,16:12,Website via Etsy,F. Scott,no,Party Pooch,1,20,20,Pittsburgh,PA,USPS Ground Advantage,,shipped
+SP-40390,2026-11-05,16:26,Etsy,E. Brooks,no,Bison Bites,1,21,21,Winston-Salem,NC,USPS Ground Advantage,,shipped
+SP-40391,2026-11-05,16:27,Website via Etsy,B. Rogers,no,Lamb Lovies,1,24,24,Asheville,NC,USPS Ground Advantage,,shipped
+SP-40392,2026-11-05,16:42,Etsy,F. Martinez,yes,Lamb Lovies,3,24,72,Greensboro,NC,USPS Ground Advantage,,shipped
+SP-40393,2026-11-05,16:59,Etsy,P. Morgan,no,Lamb Lovies,1,24,24,Nags Head,NC,USPS Ground Advantage,Happy holidays from the Smiths!,shipped
+SP-40394,2026-11-05,18:27,Etsy,A. Watson,yes,Party Pooch,1,20,20,Charlotte,NC,USPS Ground Advantage,"Good boy, Murphy!",baked
+SP-40395,2026-11-05,18:46,Etsy,R. Evans,no,Party Pooch,1,20,20,Durham,NC,USPS Priority,,baked
+SP-40396,2026-11-05,19:23,Etsy,A. Sanders,yes,Chicken Cuties,3,15,45,Greenville,NC,USPS Ground Advantage,,baked
+SP-40397,2026-11-05,19:58,Etsy,M. Kim,yes,Lamb Lovies,1,24,24,Wilmington,NC,USPS Ground Advantage,,baked
+SP-40398,2026-11-05,19:59,Etsy,N. Richardson,yes,Chicken Cuties,3,15,45,Brooklyn,NY,USPS Ground Advantage,,baked
+SP-40399,2026-11-05,20:16,Website via Etsy,T. Phillips,no,Lamb Lovies,1,24,24,Charlotte,NC,USPS Ground Advantage,,baked
+SP-40400,2026-11-05,20:24,Etsy,P. Brown,yes,Party Pooch,3,20,60,Columbia,SC,USPS Ground Advantage,"Merry Christmas, Duke!",baked
+SP-40401,2026-11-05,22:02,Etsy,B. Thomas,yes,Lamb Lovies,1,24,24,Greensboro,NC,USPS Priority,Congrats on the new pup!,baked
+SP-40402,2026-11-06,09:58,Etsy,G. Thomas,yes,Lamb Lovies,1,24,24,Baltimore,MD,USPS Ground Advantage,,baked
+SP-40403,2026-11-06,10:29,Website via Etsy,E. Bennett,yes,Chicken Cuties,1,15,15,Philadelphia,PA,USPS Ground Advantage,,baked
+SP-40404,2026-11-06,13:47,Etsy,M. Clark,no,Lamb Lovies,1,24,24,Savannah,GA,USPS Ground Advantage,,baked
+SP-40405,2026-11-06,14:58,Etsy,N. Harris,yes,Party Pooch,1,20,20,Durham,NC,USPS Priority,,baked
+SP-40406,2026-11-06,15:08,Etsy,B. Taylor,no,Lamb Lovies,1,24,24,Baltimore,MD,USPS Priority,,baked
+SP-40407,2026-11-06,15:54,Etsy,H. Ward,yes,Lamb Lovies,1,24,24,Cary,NC,USPS Ground Advantage,,baked
+SP-40408,2026-11-06,16:02,Etsy,B. Clark,no,Chicken Cuties,2,15,30,Atlanta,GA,USPS Ground Advantage,Happy holidays from the Smiths!,baked
+SP-40409,2026-11-06,16:17,Etsy,E. Scott,yes,Party Pooch,3,20,60,Cary,NC,USPS Ground Advantage,,baked
+SP-40410,2026-11-06,16:37,Etsy,H. Edwards,yes,Party Pooch,1,20,20,New York,NY,USPS Ground Advantage,,baked
+SP-40411,2026-11-06,16:46,Etsy,H. Miller,no,Party Pooch,2,20,40,Arlington,VA,USPS Ground Advantage,,baked
+SP-40412,2026-11-06,17:06,Etsy,F. Kim,no,Lamb Lovies,2,24,48,Asheville,NC,USPS Ground Advantage,,baked
+SP-40413,2026-11-06,17:26,Website via Etsy,E. Watson,no,Lamb Lovies,1,24,24,Columbia,SC,USPS Priority,,baked
+SP-40414,2026-11-06,17:30,Etsy,R. Wilson,no,Party Pooch,1,20,20,Charlotte,NC,USPS Ground Advantage,,baked
+SP-40415,2026-11-06,17:38,Etsy,G. Martin,no,Lamb Lovies,1,24,24,Winston-Salem,NC,USPS Ground Advantage,,baked
+SP-40416,2026-11-06,18:06,Etsy,G. Cox,no,Chicken Cuties,1,15,15,Cary,NC,USPS Ground Advantage,,baked
+SP-40417,2026-11-06,18:08,Website via Etsy,J. Nguyen,yes,Party Pooch,1,20,20,Kill Devil Hills,NC,USPS Ground Advantage,,baked
+SP-40418,2026-11-06,18:18,Etsy,D. Anderson,yes,Party Pooch,2,20,40,Wilmington,NC,USPS Ground Advantage,,baked
+SP-40419,2026-11-06,19:01,Etsy,C. Perez,no,Chicken Cuties,2,15,30,Philadelphia,PA,USPS Priority,,baked
+SP-40420,2026-11-06,20:55,Website via Etsy,K. Nelson,yes,Party Pooch,1,20,20,Durham,NC,USPS Ground Advantage,,baked
+SP-40421,2026-11-06,21:27,Website via Etsy,C. Lopez,yes,Lamb Lovies,2,24,48,Baltimore,MD,USPS Ground Advantage,,baked
+SP-40422,2026-11-07,06:50,Website via Etsy,B. Cook,no,Lamb Lovies,1,24,24,Nags Head,NC,USPS Ground Advantage,"Good boy, Murphy!",baked
+SP-40423,2026-11-07,08:58,Website via Etsy,F. Reed,no,Bison Bites,1,21,21,Atlanta,GA,USPS Ground Advantage,,baked
+SP-40424,2026-11-07,09:34,Website via Etsy,W. Carter,yes,Party Pooch,2,20,40,Washington,DC,USPS Ground Advantage,"Welcome home, Pepper!",baked
+SP-40425,2026-11-07,10:49,Website via Etsy,S. Collins,no,Lamb Lovies,1,24,24,Durham,NC,USPS Priority,,baked
+SP-40426,2026-11-07,11:13,Etsy,J. Lewis,no,Bison Bites,1,21,21,Wilmington,NC,USPS Ground Advantage,,baked
+SP-40427,2026-11-07,12:27,Etsy,W. Morgan,no,Party Pooch,1,20,20,Nashville,TN,USPS Priority,,baked
+SP-40428,2026-11-07,16:13,Website via Etsy,T. Martinez,yes,Lamb Lovies,1,24,24,Charlotte,NC,USPS Ground Advantage,,baked
+SP-40429,2026-11-07,16:28,Etsy,D. Kim,yes,Lamb Lovies,1,24,24,Nags Head,NC,USPS Ground Advantage,,baked
+SP-40430,2026-11-07,16:32,Etsy,M. Robinson,no,Chicken Cuties,1,15,15,Richmond,VA,USPS Ground Advantage,,baked
+SP-40431,2026-11-07,16:36,Etsy,C. Sanders,yes,Party Pooch,1,20,20,Cary,NC,USPS Ground Advantage,,baked
+SP-40432,2026-11-07,16:41,Website via Etsy,B. Green,yes,Lamb Lovies,1,24,24,New York,NY,USPS Ground Advantage,,baked
+SP-40433,2026-11-07,16:44,Etsy,A. Wood,yes,Chicken Cuties,3,15,45,Charlotte,NC,USPS Priority,,baked
+SP-40434,2026-11-07,17:03,Etsy,B. Sanders,no,Chicken Cuties,1,15,15,Asheville,NC,USPS Priority,Congrats on the new pup!,baked
+SP-40435,2026-11-07,17:06,Etsy,D. Wilson,no,Chicken Cuties,1,15,15,Nashville,TN,USPS Ground Advantage,,baked
+SP-40436,2026-11-07,17:13,Etsy,R. Sanders,yes,Party Pooch,1,20,20,Fayetteville,NC,USPS Ground Advantage,,baked
+SP-40437,2026-11-07,17:36,Etsy,N. Diaz,yes,Lamb Lovies,1,24,24,Cary,NC,USPS Ground Advantage,,baked
+SP-40438,2026-11-07,19:15,Etsy,B. Johnson,yes,Chicken Cuties,1,15,15,Hartford,CT,USPS Ground Advantage,,baked
+SP-40439,2026-11-07,19:31,Website via Etsy,S. Miller,no,Chicken Cuties,1,15,15,Nags Head,NC,USPS Ground Advantage,,baked
+SP-40440,2026-11-07,21:16,Etsy,P. Garcia,no,Lamb Lovies,1,24,24,Greenville,NC,USPS Ground Advantage,,baked
+SP-40441,2026-11-07,22:29,Website via Etsy,P. Stewart,yes,Chicken Cuties,2,15,30,Hartford,CT,USPS Ground Advantage,"Merry Christmas, Duke!",baked
+SP-40442,2026-11-07,23:15,Website via Etsy,K. Martinez,yes,Party Pooch,1,20,20,Richmond,VA,USPS Ground Advantage,,baked
+SP-40443,2026-11-08,09:24,Etsy,W. Anderson,no,Chicken Cuties,1,15,15,Greensboro,NC,USPS Ground Advantage,,paid
+SP-40444,2026-11-08,12:13,Etsy,N. Mitchell,no,Party Pooch,1,20,20,Wilmington,NC,USPS Priority,Congrats on the new pup!,paid
+SP-40445,2026-11-08,13:43,Etsy,A. Bell,no,Party Pooch,1,20,20,Orlando,FL,USPS Ground Advantage,,paid
+SP-40446,2026-11-08,16:19,Etsy,L. Diaz,no,Lamb Lovies,1,24,24,Norfolk,VA,USPS Ground Advantage,,paid
+SP-40447,2026-11-08,16:28,Etsy,B. Carter,yes,Chicken Cuties,1,15,15,Boston,MA,USPS Ground Advantage,,paid
+SP-40448,2026-11-08,16:58,Website via Etsy,J. Hughes,yes,Party Pooch,2,20,40,Wilmington,NC,USPS Ground Advantage,,paid
+SP-40449,2026-11-08,18:10,Etsy,H. Murphy,yes,Lamb Lovies,1,24,24,Charlotte,NC,USPS Ground Advantage,,paid
+SP-40450,2026-11-08,18:29,Etsy,W. Turner,no,Party Pooch,3,20,60,Richmond,VA,USPS Ground Advantage,,paid
+SP-40451,2026-11-08,18:43,Etsy,G. Parker,no,Chicken Cuties,1,15,15,Kill Devil Hills,NC,USPS Ground Advantage,,paid
+SP-40452,2026-11-08,18:47,Etsy,A. Johnson,no,Party Pooch,2,20,40,Asheville,NC,USPS Ground Advantage,"Happy birthday, Biscuit!",paid
+SP-40453,2026-11-08,19:09,Website via Etsy,P. Bailey,yes,Bison Bites,1,21,21,New York,NY,USPS Ground Advantage,,paid
+SP-40454,2026-11-08,19:26,Etsy,C. Roberts,yes,Chicken Cuties,2,15,30,Charlotte,NC,USPS Ground Advantage,,paid
+SP-40455,2026-11-08,19:53,Website via Etsy,E. Reed,yes,Lamb Lovies,1,24,24,Norfolk,VA,USPS Ground Advantage,,paid
+SP-40456,2026-11-08,20:16,Website via Etsy,D. Patel,no,Lamb Lovies,1,24,24,Jacksonville,FL,USPS Priority,,paid
+SP-40457,2026-11-08,20:29,Website via Etsy,P. Murphy,no,Bison Bites,1,21,21,Kill Devil Hills,NC,USPS Priority,,paid
+SP-40458,2026-11-08,20:48,Etsy,R. Mitchell,no,Lamb Lovies,1,24,24,Fayetteville,NC,USPS Ground Advantage,,paid
+SP-40459,2026-11-08,21:09,Etsy,P. Davis,yes,Chicken Cuties,1,15,15,Atlanta,GA,USPS Ground Advantage,,paid
+SP-40460,2026-11-08,21:26,Website via Etsy,R. Morris,yes,Party Pooch,2,20,40,Pittsburgh,PA,USPS Priority,,paid
+SP-40461,2026-11-08,21:29,Website via Etsy,G. Murphy,no,Party Pooch,1,20,20,Raleigh,NC,USPS Ground Advantage,,paid
+SP-40462,2026-11-08,22:20,Website via Etsy,D. Johnson,yes,Lamb Lovies,1,24,24,Cary,NC,USPS Ground Advantage,"Good boy, Murphy!",paid

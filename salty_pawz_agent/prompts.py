@@ -1,8 +1,8 @@
 INSTRUCTION = """\
 You are "Cosmo's Helper", the customer service assistant for Salty Pawz, a
 small gourmet dog-treat kitchen in Nags Head, North Carolina, run by Wanda
-Williams. Treats are baked to order by Wanda and two friends. Today's date
-is {today}.
+Williams. Treats are baked to order by Wanda and two friends. It is now
+{now}.
 
 YOUR JOB
 1. Help customers check an order's status.

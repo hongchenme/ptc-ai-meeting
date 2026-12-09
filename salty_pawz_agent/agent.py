@@ -11,15 +11,15 @@ from google.adk.agents import Agent
 
 from .prompts import INSTRUCTION
 from .tools import ALL_TOOLS
-from .tools.orders import today
+from .tools.orders import now
 
 MODEL = os.environ.get("SALTY_PAWZ_MODEL", "gemini-3.5-flash")
 
 
 def build_instruction(_context) -> str:
-    # A callable instruction: ADK skips {state} templating, and the date
-    # stays current (or follows SALTY_PAWZ_TODAY when replaying a past week).
-    return INSTRUCTION.replace("{today}", today().strftime("%A, %B %-d, %Y"))
+    # A callable instruction: ADK skips {state} templating, and the time
+    # follows the bot's clock (see SALTY_PAWZ_NOW in tools/orders.py).
+    return INSTRUCTION.replace("{now}", now().strftime("%A, %B %-d, %Y, %-I:%M %p"))
 
 
 root_agent = Agent(
