@@ -65,11 +65,44 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
 cp salty_pawz_agent/.env.example salty_pawz_agent/.env
-# then put your Gemini API key in salty_pawz_agent/.env
+# then put your Gemini API key in salty_pawz_agent/.env (see below)
 
 adk web          # chat UI at http://localhost:8000, pick salty_pawz_agent
 adk run salty_pawz_agent    # or chat in the terminal
 ```
+
+### Where the API key goes
+
+The agent (`LlmAgent` in `salty_pawz_agent/agent.py`) calls Gemini, so it needs
+a Google API key. **Put the key in `salty_pawz_agent/.env`**:
+
+```bash
+# salty_pawz_agent/.env
+GOOGLE_GENAI_USE_ENTERPRISE=0
+GOOGLE_API_KEY=paste-your-key-here
+```
+
+- Get a key at https://aistudio.google.com/apikey (Google AI Studio).
+- `salty_pawz_agent/.env.example` is the template: copy it to `.env` and
+  fill in the key.
+- `adk web`, `adk run` and `scripts/run_inbox_demo.py` all read this file
+  automatically. You don't need to change any code.
+- `.env` is listed in `.gitignore`. **Never commit it**, and don't put the
+  key in `agent.py` or anywhere else in the repo.
+- If you prefer, export the variables in your shell instead
+  (`export GOOGLE_API_KEY=...`). Shell variables take precedence over `.env`.
+
+**Using Vertex AI (Google Cloud) instead of an API key?** Put these in the
+same `.env`, and sign in with `gcloud auth application-default login`:
+
+```bash
+GOOGLE_GENAI_USE_ENTERPRISE=1
+GOOGLE_CLOUD_PROJECT=your-project-id
+GOOGLE_CLOUD_LOCATION=us-central1
+```
+
+To use a different Gemini model, set `SALTY_PAWZ_MODEL` in the same file
+(default `gemini-3.5-flash`).
 
 Replay Wanda's whole Tuesday inbox through the bot, and see her queue:
 
